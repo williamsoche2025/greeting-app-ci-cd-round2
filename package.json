@@ -1,0 +1,26 @@
+{
+  "name": "greeting-app-ci-cd-round2-",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/williamsoche2025/greeting-app-ci-cd-round2-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/williamsoche2025/greeting-app-ci-cd-round2-/issues"
+  },
+  "homepage": "https://github.com/williamsoche2025/greeting-app-ci-cd-round2-#readme",
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5"
+  }
+}
